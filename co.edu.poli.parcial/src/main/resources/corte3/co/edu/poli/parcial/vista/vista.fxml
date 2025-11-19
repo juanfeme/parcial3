@@ -16,30 +16,30 @@
     <HBox spacing="20">
         <VBox spacing="10">
             <Label text="Datos del Producto:" style="-fx-font-weight: bold;"/>
-            <TextField fx:id="txtId" promptText="ID del producto" prefWidth="200"/>
-            <TextField fx:id="txtNombre" promptText="Nombre del producto" prefWidth="200"/>
-            <TextField fx:id="txtPrecio" promptText="Precio" prefWidth="200"/>
-            <TextField fx:id="txtStock" promptText="Stock" prefWidth="200"/>
-            <ComboBox fx:id="comboTipoProducto" promptText="Seleccione tipo" prefWidth="200"/>
+            <TextField fx:id="txtId" promptText="ID del producto *" prefWidth="200"/>
+            <TextField fx:id="txtNombre" promptText="Nombre del producto *" prefWidth="200"/>
+            <TextField fx:id="txtPrecio" promptText="Precio *" prefWidth="200"/>
+            <TextField fx:id="txtStock" promptText="Stock *" prefWidth="200"/>
+            <ComboBox fx:id="comboTipoProducto" promptText="Seleccione tipo *" prefWidth="200"/>
         </VBox>
         
         <VBox spacing="10">
             <Label text="Campos Específicos:" style="-fx-font-weight: bold;"/>
             <Label text="Electrónicos:" style="-fx-font-weight: bold; -fx-text-fill: #2196F3;"/>
-            <TextField fx:id="txtMarca" promptText="Marca" prefWidth="200"/>
-            <TextField fx:id="txtModelo" promptText="Modelo" prefWidth="200"/>
-            <TextField fx:id="txtGarantia" promptText="Garantía (meses)" prefWidth="200"/>
+            <TextField fx:id="txtMarca" promptText="Marca *" prefWidth="200"/>
+            <TextField fx:id="txtModelo" promptText="Modelo *" prefWidth="200"/>
+            <TextField fx:id="txtGarantia" promptText="Garantía (meses) *" prefWidth="200"/>
             
             <Label text="Ropa:" style="-fx-font-weight: bold; -fx-text-fill: #4CAF50;"/>
-            <TextField fx:id="txtTalla" promptText="Talla" prefWidth="200"/>
-            <TextField fx:id="txtColor" promptText="Color" prefWidth="200"/>
-            <TextField fx:id="txtMaterial" promptText="Material" prefWidth="200"/>
+            <TextField fx:id="txtTalla" promptText="Talla *" prefWidth="200"/>
+            <TextField fx:id="txtColor" promptText="Color *" prefWidth="200"/>
+            <TextField fx:id="txtMaterial" promptText="Material *" prefWidth="200"/>
         </VBox>
         
         <VBox spacing="10">
             <Label text="Datos del Proveedor:" style="-fx-font-weight: bold;"/>
-            <TextField fx:id="txtProvId" promptText="ID Proveedor" prefWidth="200"/>
-            <TextField fx:id="txtProvNombre" promptText="Nombre Proveedor" prefWidth="200"/>
+            <TextField fx:id="txtProvId" promptText="ID Proveedor *" prefWidth="200"/>
+            <TextField fx:id="txtProvNombre" promptText="Nombre Proveedor *" prefWidth="200"/>
             <TextField fx:id="txtProvTelefono" promptText="Teléfono" prefWidth="200"/>
             <TextField fx:id="txtProvEmail" promptText="Email" prefWidth="200"/>
         </VBox>
@@ -57,7 +57,7 @@
     </HBox>
     
     <Label text="Lista de Productos:" style="-fx-font-weight: bold;"/>
-    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS" prefHeight="300">
         <columns>
             <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
             <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150"/>
@@ -67,5 +67,7 @@
             <TableColumn fx:id="colProveedor" text="Proveedor" prefWidth="120"/>
         </columns>
     </TableView>
+    
+    <Label text="* Campos obligatorios" style="-fx-font-size: 10; -fx-text-fill: #666;"/>
     
 </VBox>

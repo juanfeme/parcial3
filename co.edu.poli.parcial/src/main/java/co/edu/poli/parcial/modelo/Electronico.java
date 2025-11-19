@@ -1,6 +1,9 @@
 package co.edu.poli.parcial.modelo;
 
-public class Electronico extends Producto {
+import java.io.Serializable;
+
+public class Electronico extends Producto implements Serializable {
+    private static final long serialVersionUID = 2L;
     private String marca;
     private String modelo;
     private int garantiaMeses;
@@ -13,7 +16,6 @@ public class Electronico extends Producto {
         this.garantiaMeses = garantiaMeses;
     }
     
-    // Getters y Setters
     public String getMarca() { return marca; }
     public void setMarca(String marca) { this.marca = marca; }
     
@@ -30,7 +32,6 @@ public class Electronico extends Producto {
     
     @Override
     public String toString() {
-        return super.toString() + String.format(", Marca: %s, Modelo: %s, Garantía: %d meses", 
-                                              marca, modelo, garantiaMeses);
+        return super.toString() + String.format(", Marca: %s, Modelo: %s, Garantía: %d meses", marca, modelo, garantiaMeses);
     }
 }

@@ -1,6 +1,9 @@
 package co.edu.poli.parcial.modelo;
 
-public class Ropa extends Producto {
+import java.io.Serializable;
+
+public class Ropa extends Producto implements Serializable {
+    private static final long serialVersionUID = 3L;
     private String talla;
     private String color;
     private String material;
@@ -13,7 +16,6 @@ public class Ropa extends Producto {
         this.material = material;
     }
     
-    // Getters y Setters
     public String getTalla() { return talla; }
     public void setTalla(String talla) { this.talla = talla; }
     
@@ -30,7 +32,6 @@ public class Ropa extends Producto {
     
     @Override
     public String toString() {
-        return super.toString() + String.format(", Talla: %s, Color: %s, Material: %s", 
-                                              talla, color, material);
+        return super.toString() + String.format(", Talla: %s, Color: %s, Material: %s", talla, color, material);
     }
 }

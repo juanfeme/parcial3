@@ -18,7 +18,6 @@ public abstract class Producto implements Serializable {
         this.proveedor = proveedor;
     }
     
-    // Getters y Setters
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }
     
@@ -38,7 +37,6 @@ public abstract class Producto implements Serializable {
     
     @Override
     public String toString() {
-        return String.format("ID: %s, Nombre: %s, Precio: $%.2f, Stock: %d", 
-                           id, nombre, precio, stock);
+        return String.format("ID: %s, Nombre: %s, Precio: $%.2f, Stock: %d", id, nombre, precio, stock);
     }
 }

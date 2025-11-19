@@ -3,7 +3,7 @@ package co.edu.poli.parcial.modelo;
 import java.io.Serializable;
 
 public class Proveedor implements Serializable {
-    private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID = 4L;
     private String id;
     private String nombre;
     private String telefono;
@@ -16,7 +16,6 @@ public class Proveedor implements Serializable {
         this.email = email;
     }
     
-    // Getters y Setters
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }
     
