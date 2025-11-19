@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="co.edu.poli.parcial.controladores.Controlador"
+      spacing="15" 
+      style="-fx-padding: 20;">
+    
+    <Label text="Sistema de Gestión de Productos" 
+           style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+    
+    <HBox spacing="20">
+        <VBox spacing="10">
+            <Label text="Datos del Producto:" style="-fx-font-weight: bold;"/>
+            <TextField fx:id="txtId" promptText="ID del producto" prefWidth="200"/>
+            <TextField fx:id="txtNombre" promptText="Nombre del producto" prefWidth="200"/>
+            <TextField fx:id="txtPrecio" promptText="Precio" prefWidth="200"/>
+            <TextField fx:id="txtStock" promptText="Stock" prefWidth="200"/>
+            <ComboBox fx:id="comboTipoProducto" promptText="Seleccione tipo" prefWidth="200"/>
+        </VBox>
+        
+        <VBox spacing="10">
+            <Label text="Campos Específicos:" style="-fx-font-weight: bold;"/>
+            <Label text="Electrónicos:" style="-fx-font-weight: bold; -fx-text-fill: #2196F3;"/>
+            <TextField fx:id="txtMarca" promptText="Marca" prefWidth="200"/>
+            <TextField fx:id="txtModelo" promptText="Modelo" prefWidth="200"/>
+            <TextField fx:id="txtGarantia" promptText="Garantía (meses)" prefWidth="200"/>
+            
+            <Label text="Ropa:" style="-fx-font-weight: bold; -fx-text-fill: #4CAF50;"/>
+            <TextField fx:id="txtTalla" promptText="Talla" prefWidth="200"/>
+            <TextField fx:id="txtColor" promptText="Color" prefWidth="200"/>
+            <TextField fx:id="txtMaterial" promptText="Material" prefWidth="200"/>
+        </VBox>
+        
+        <VBox spacing="10">
+            <Label text="Datos del Proveedor:" style="-fx-font-weight: bold;"/>
+            <TextField fx:id="txtProvId" promptText="ID Proveedor" prefWidth="200"/>
+            <TextField fx:id="txtProvNombre" promptText="Nombre Proveedor" prefWidth="200"/>
+            <TextField fx:id="txtProvTelefono" promptText="Teléfono" prefWidth="200"/>
+            <TextField fx:id="txtProvEmail" promptText="Email" prefWidth="200"/>
+        </VBox>
+    </HBox>
+    
+    <HBox spacing="10">
+        <Button text="Crear Producto" onAction="#handleCrearProducto" 
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Actualizar Producto" onAction="#handleActualizarProducto" 
+                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Eliminar Producto" onAction="#handleEliminarProducto" 
+                style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Limpiar Campos" onAction="#handleLimpiarCampos" 
+                style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    </HBox>
+    
+    <Label text="Lista de Productos:" style="-fx-font-weight: bold;"/>
+    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+            <TableColumn fx:id="colPrecio" text="Precio" prefWidth="100"/>
+            <TableColumn fx:id="colStock" text="Stock" prefWidth="80"/>
+            <TableColumn fx:id="colProveedor" text="Proveedor" prefWidth="120"/>
+        </columns>
+    </TableView>
+    
+</VBox>
